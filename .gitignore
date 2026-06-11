@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+
+# Vite
+.vite/
+
+diagnosisai.db
+
+__pycache__/
+
+backend/saved_artifacts/*.pkl
